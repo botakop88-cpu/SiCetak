@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #131417;
+  --navy: #131417;
+  --navy-dark: #0b0c0e;
+  --gold: #04b2d9;
+  --gold-dark: #0394b5;
+  --gold-light: #e5f7fb;
+  --cream: #f6f8f9;
+  --cyan: #04b2d9;
+  --cyan-dark: #0394b5;
+  --cyan-light: #e5f7fb;
+  --magenta: #d9048e;
+  --magenta-dark: #b10870;
+  --magenta-light: #fbe4f4;
+  --yellow: #f2cb05;
+  --yellow-dark: #d9b104;
+  --yellow-light: #fdf3bf;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-navy-dark: var(--navy-dark);
+  --color-gold: var(--gold);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-light: var(--gold-light);
+  --color-cream: var(--cream);
+  --color-cyan: var(--cyan);
+  --color-cyan-dark: var(--cyan-dark);
+  --color-cyan-light: var(--cyan-light);
+  --color-magenta: var(--magenta);
+  --color-magenta-dark: var(--magenta-dark);
+  --color-magenta-light: var(--magenta-light);
+  --color-yellow: var(--yellow);
+  --color-yellow-dark: var(--yellow-dark);
+  --color-yellow-light: var(--yellow-light);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-playfair);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
